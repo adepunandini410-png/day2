@@ -1,0 +1,12 @@
+let fullname="nandu"
+let age=20
+let semester="finalyear"
+let studenthaslaptop=true
+let attendedclasses=95
+let total=100
+let percentage=(attendclasses/total)*100
+console.log(fullname);
+console.log(age);
+console.log(semester);
+console.log(studentslaptop);
+console.log(attendance=percentage+"%");
